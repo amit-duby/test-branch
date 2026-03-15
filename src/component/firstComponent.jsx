@@ -1,7 +1,7 @@
 import React from "react";
 
-const firstComponent = () => {
+const FirstComponent = () => {
   return <div>firstComponent</div>;
 };
 
-export default firstComponent;
+export default FirstComponent;
